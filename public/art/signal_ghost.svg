@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="sgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1012"/>
+      <stop offset="100%" stop-color="#191B1E"/>
+    </linearGradient>
+    <radialGradient id="crtGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#E84A27" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0E1012" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sgBg)"/>
+  <rect width="1280" height="720" fill="url(#crtGlow)"/>
+  <!-- Oscilloscope grid -->
+  <g stroke="#F2EFE9" stroke-opacity="0.07" stroke-width="1">
+    <line x1="160" y1="120" x2="1120" y2="120"/><line x1="160" y1="240" x2="1120" y2="240"/>
+    <line x1="160" y1="360" x2="1120" y2="360"/><line x1="160" y1="480" x2="1120" y2="480"/>
+    <line x1="160" y1="600" x2="1120" y2="600"/>
+    <line x1="320" y1="120" x2="320" y2="600"/><line x1="480" y1="120" x2="480" y2="600"/>
+    <line x1="640" y1="120" x2="640" y2="600"/><line x1="800" y1="120" x2="800" y2="600"/>
+    <line x1="960" y1="120" x2="960" y2="600"/>
+  </g>
+  <rect x="160" y="120" width="960" height="480" stroke="#F2EFE9" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Radar circles -->
+  <circle cx="640" cy="360" r="190" stroke="#D9A043" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="640" cy="360" r="120" stroke="#E84A27" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="640" cy="360" r="52" stroke="#F2EFE9" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Vermilion analog waveform -->
+  <path d="M160 360 L300 360 L340 280 L380 440 L430 220 L485 500 L540 310 L590 405 L640 190 L690 520 L745 270 L800 410 L850 320 L900 390 L940 360 L1120 360" stroke="#E84A27" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M160 360 L300 360 L340 310 L390 405 L445 280 L500 445 L560 330 L640 250 L720 455 L790 310 L860 385 L940 360 L1120 360" stroke="#D9A043" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="640" cy="190" r="6" fill="#F2EFE9"/>
+  <circle cx="430" cy="220" r="5" fill="#E84A27"/>
+</svg>

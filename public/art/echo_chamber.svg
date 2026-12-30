@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="ecBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F2EFE9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F2EFE9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ecBg)"/>
+  <!-- Light shaft -->
+  <polygon points="360,0 760,0 1060,720 180,720" fill="url(#shaft)"/>
+  <!-- Concentric acoustic rings -->
+  <circle cx="640" cy="410" r="320" stroke="#F2EFE9" stroke-opacity="0.06" stroke-width="1"/>
+  <circle cx="640" cy="410" r="240" stroke="#F2EFE9" stroke-opacity="0.10" stroke-width="1"/>
+  <circle cx="640" cy="410" r="160" stroke="#D9A043" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="640" cy="410" r="88" stroke="#E84A27" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Brass pendulums -->
+  <line x1="480" y1="0" x2="480" y2="380" stroke="#8D8980" stroke-width="1.5"/>
+  <circle cx="480" cy="396" r="22" fill="#D9A043"/>
+  <line x1="640" y1="0" x2="640" y2="390" stroke="#F2EFE9" stroke-width="2"/>
+  <circle cx="640" cy="410" r="34" fill="#E84A27"/>
+  <line x1="800" y1="0" x2="800" y2="340" stroke="#8D8980" stroke-width="1.5"/>
+  <circle cx="800" cy="356" r="18" fill="#D8D3C8"/>
+  <!-- Brutalist floor line -->
+  <rect x="0" y="610" width="1280" height="110" fill="#101012"/>
+  <line x1="0" y1="610" x2="1280" y2="610" stroke="#F2EFE9" stroke-opacity="0.18"/>
+</svg>

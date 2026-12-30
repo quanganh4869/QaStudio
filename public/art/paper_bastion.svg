@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="pbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1614"/>
+      <stop offset="100%" stop-color="#0E0D0C"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="35%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#D9A043" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1A1614" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#pbBg)"/>
+  <rect width="1280" height="720" fill="url(#lamp)"/>
+  <!-- Isometric drafting table grid -->
+  <polygon points="640,140 1080,360 640,580 200,360" fill="#151312" stroke="#F2EFE9" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Folded cardstock architectural citadel -->
+  <polygon points="480,370 640,290 640,470 480,550" fill="#D8D3C8"/>
+  <polygon points="640,290 800,370 800,550 640,470" fill="#8D8980"/>
+  <polygon points="480,370 640,290 800,370 640,450" fill="#F2EFE9"/>
+  <!-- Upper tower -->
+  <polygon points="560,270 640,230 640,350 560,390" fill="#E5DFD3"/>
+  <polygon points="640,230 720,270 720,390 640,350" fill="#6F6A62"/>
+  <polygon points="560,270 640,230 720,270 640,310" fill="#FAF7F0"/>
+  <!-- Vermilion folded banner -->
+  <polygon points="640,140 695,165 640,192" fill="#E84A27"/>
+  <line x1="640" y1="140" x2="640" y2="250" stroke="#F2EFE9" stroke-width="2"/>
+  <!-- Flanking walls -->
+  <polygon points="340,410 440,360 440,470 340,520" fill="#B5AFA4"/>
+  <polygon points="840,360 940,410 940,520 840,470" fill="#4E4A44"/>
+</svg>

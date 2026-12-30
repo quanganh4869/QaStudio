@@ -1,0 +1,225 @@
+/* ============================================================================
+ * QAStudio Admin — Clean, Calm, Everyday Management Workspace
+ * Scoped strictly to .admin-shell so the Player Website is never affected.
+ * Default: Crisp Neutral Light (Stripe / Linear / Shopify style)
+ * Optional: Soft Slate Dark via [data-admin-theme="dark"]
+ * ============================================================================ */
+
+.admin-shell {
+  --adm-bg: #f6f7f9;
+  --adm-surface: #ffffff;
+  --adm-subtle: #f1f3f6;
+  --adm-hover: #f3f4f6;
+  --adm-border: #e5e7eb;
+  --adm-border-strong: #d1d5db;
+  --adm-text: #111827;
+  --adm-text-2: #374151;
+  --adm-muted: #6b7280;
+  --adm-faint: #9ca3af;
+  --adm-accent: #2563eb;
+  --adm-accent-soft: #eff6ff;
+  --adm-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 1px rgba(16, 24, 40, 0.02);
+
+  background-color: var(--adm-bg);
+  color: var(--adm-text);
+  font-family: "Be Vietnam Pro", "Inter", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+
+.admin-shell[data-admin-theme="dark"] {
+  --adm-bg: #12141a;
+  --adm-surface: #191c24;
+  --adm-subtle: #20242f;
+  --adm-hover: #252a36;
+  --adm-border: rgba(255, 255, 255, 0.08);
+  --adm-border-strong: rgba(255, 255, 255, 0.14);
+  --adm-text: #f3f4f6;
+  --adm-text-2: #d1d5db;
+  --adm-muted: #9ca3af;
+  --adm-faint: #6b7280;
+  --adm-accent: #3b82f6;
+  --adm-accent-soft: rgba(59, 130, 246, 0.14);
+  --adm-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+
+  color-scheme: dark;
+}
+
+/* Smooth panel & table transitions */
+.admin-shell .adm-card {
+  background-color: var(--adm-surface);
+  border: 1px solid var(--adm-border);
+  border-radius: 0.75rem;
+  box-shadow: var(--adm-shadow);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.admin-shell .adm-card-hover:hover {
+  border-color: var(--adm-border-strong);
+  box-shadow: 0 4px 12px rgba(16, 24, 40, 0.06);
+}
+
+/* ============================================================================
+ * Clean Light-Mode Semantic Normalization for Admin Subpages
+ * Ensures all 18 admin views (Users, Games, Logs, Security, Infra, Ops...)
+ * seamlessly share the calm, legible light workspace without harsh black boxes.
+ * ============================================================================ */
+
+.admin-shell[data-admin-theme="light"] .bg-\[\#111317\],
+.admin-shell[data-admin-theme="light"] .bg-\[\#111317\]\/95 {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.admin-shell[data-admin-theme="light"] .bg-\[\#0B0C0E\],
+.admin-shell[data-admin-theme="light"] .bg-\[\#171A21\],
+.admin-shell[data-admin-theme="light"] .bg-\[\#0d0f13\] {
+  background-color: #f6f7f9 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-black\/40 {
+  background-color: #f3f4f6 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .hover\:bg-white\/\[0\.02\]:hover,
+.admin-shell[data-admin-theme="light"] .hover\:bg-white\/\[0\.03\]:hover,
+.admin-shell[data-admin-theme="light"] .hover\:bg-white\/\[0\.04\]:hover,
+.admin-shell[data-admin-theme="light"] .hover\:bg-white\/\[0\.05\]:hover,
+.admin-shell[data-admin-theme="light"] .hover\:bg-white\/\[0\.06\]:hover {
+  background-color: #f3f4f6 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-white\/\[0\.03\],
+.admin-shell[data-admin-theme="light"] .bg-white\/\[0\.04\],
+.admin-shell[data-admin-theme="light"] .bg-white\/\[0\.05\],
+.admin-shell[data-admin-theme="light"] .bg-white\/\[0\.06\] {
+  background-color: #f3f4f6 !important;
+}
+
+/* Borders */
+.admin-shell[data-admin-theme="light"] [class*="border-white/"] {
+  border-color: #e5e7eb !important;
+}
+
+.admin-shell[data-admin-theme="light"] [class*="divide-white/"] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #eef0f3 !important;
+}
+
+/* Crisp readable typography in light mode */
+.admin-shell[data-admin-theme="light"] .text-zinc-100,
+.admin-shell[data-admin-theme="light"] .text-zinc-200 {
+  color: #111827 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-zinc-300 {
+  color: #374151 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-zinc-400 {
+  color: #6b7280 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-zinc-500,
+.admin-shell[data-admin-theme="light"] .text-zinc-600 {
+  color: #6b7280 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .hover\:text-zinc-100:hover,
+.admin-shell[data-admin-theme="light"] .hover\:text-zinc-200:hover,
+.admin-shell[data-admin-theme="light"] .hover\:text-white:hover {
+  color: #111827 !important;
+}
+
+/* Keep solid action buttons with white text legible */
+.admin-shell[data-admin-theme="light"] .bg-blue-600,
+.admin-shell[data-admin-theme="light"] .bg-rose-600,
+.admin-shell[data-admin-theme="light"] .bg-emerald-600,
+.admin-shell[data-admin-theme="light"] .bg-slate-900 {
+  color: #ffffff !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-blue-600:hover,
+.admin-shell[data-admin-theme="light"] .bg-rose-600:hover,
+.admin-shell[data-admin-theme="light"] .bg-emerald-600:hover,
+.admin-shell[data-admin-theme="light"] .bg-slate-900:hover {
+  color: #ffffff !important;
+}
+
+/* Soft, legible semantic status colors on white backgrounds */
+.admin-shell[data-admin-theme="light"] .text-blue-400,
+.admin-shell[data-admin-theme="light"] .text-blue-300 {
+  color: #2563eb !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-emerald-400,
+.admin-shell[data-admin-theme="light"] .text-emerald-300 {
+  color: #059669 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-amber-400,
+.admin-shell[data-admin-theme="light"] .text-amber-300 {
+  color: #b45309 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .text-rose-400,
+.admin-shell[data-admin-theme="light"] .text-rose-300,
+.admin-shell[data-admin-theme="light"] .text-rose-200 {
+  color: #be123c !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-emerald-500\/12,
+.admin-shell[data-admin-theme="light"] .bg-emerald-500\/10,
+.admin-shell[data-admin-theme="light"] .bg-emerald-500\/15 {
+  background-color: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-amber-500\/12,
+.admin-shell[data-admin-theme="light"] .bg-amber-500\/10,
+.admin-shell[data-admin-theme="light"] .bg-amber-500\/15 {
+  background-color: #fffbeb !important;
+  border-color: #fde68a !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-rose-500\/12,
+.admin-shell[data-admin-theme="light"] .bg-rose-500\/8,
+.admin-shell[data-admin-theme="light"] .bg-rose-500\/10,
+.admin-shell[data-admin-theme="light"] .bg-rose-500\/15 {
+  background-color: #fff1f2 !important;
+  border-color: #fecdd3 !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-blue-500\/12,
+.admin-shell[data-admin-theme="light"] .bg-blue-500\/10,
+.admin-shell[data-admin-theme="light"] .bg-blue-500\/15 {
+  background-color: #eff6ff !important;
+  border-color: #bfdbfe !important;
+}
+
+.admin-shell[data-admin-theme="light"] .bg-zinc-500\/12,
+.admin-shell[data-admin-theme="light"] .bg-zinc-500\/15 {
+  background-color: #f3f4f6 !important;
+  border-color: #e5e7eb !important;
+}
+
+/* Clean rounded corners & subtle table headers */
+.admin-shell table thead {
+  background-color: var(--adm-subtle);
+}
+
+.admin-shell table th {
+  font-weight: 600;
+  color: var(--adm-muted);
+}
+
+.admin-shell input,
+.admin-shell select,
+.admin-shell textarea {
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.admin-shell input:focus,
+.admin-shell select:focus,
+.admin-shell textarea:focus {
+  border-color: var(--adm-accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}

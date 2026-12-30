@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="apBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1918"/>
+      <stop offset="60%" stop-color="#2D201B"/>
+      <stop offset="100%" stop-color="#0E0D0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#apBg)"/>
+  <!-- Volcanic ash monoliths -->
+  <polygon points="120,720 220,160 360,190 420,720" fill="#151314"/>
+  <polygon points="480,720 580,90 740,120 820,720" fill="#1B1819" stroke="#423A36" stroke-width="1"/>
+  <polygon points="880,720 960,210 1120,250 1180,720" fill="#121112"/>
+  <!-- Horizon ember band -->
+  <rect x="0" y="455" width="1280" height="4" fill="#E84A27" fill-opacity="0.7"/>
+  <!-- Ridge foreground -->
+  <polygon points="0,560 440,490 920,580 1280,520 1280,720 0,720" fill="#0B0B0D"/>
+  <!-- Scout silhouette with vermilion scarf -->
+  <rect x="424" y="452" width="10" height="38" fill="#F2EFE9"/>
+  <path d="M434 460 L488 474 L434 472 Z" fill="#E84A27"/>
+</svg>
