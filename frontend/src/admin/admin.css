@@ -1,0 +1,1293 @@
+/* Local fallback for Vietnamese when the web font service is unavailable. */
+@font-face {
+  font-family: QA Vietnam;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/games/chieu-nay-da-bong/assets/be-vietnam-pro-latin-500-normal-Bbj_xnOx.woff2) format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323,
+    U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212,
+    U+2215;
+}
+@font-face {
+  font-family: QA Vietnam;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/games/chieu-nay-da-bong/assets/be-vietnam-pro-vietnamese-500-normal-B9Cv-RWO.woff2)
+    format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: QA Vietnam;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/games/chieu-nay-da-bong/assets/be-vietnam-pro-latin-700-normal-BTn4XQvX.woff2) format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323,
+    U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212,
+    U+2215;
+}
+@font-face {
+  font-family: QA Vietnam;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/games/chieu-nay-da-bong/assets/be-vietnam-pro-vietnamese-700-normal-Cy3kG7ja.woff2)
+    format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+.qa {
+  --line: #e3e6ee;
+  --ink: #1a2138;
+  --sub: #647087;
+  --violet: #5949d4;
+  --side: 238px;
+  color-scheme: light;
+  min-height: 100dvh;
+  background: #f5f6fa;
+  color: var(--ink);
+  font:
+    400 14px/1.55 'Be Vietnam Pro',
+    'QA Vietnam',
+    'Segoe UI',
+    system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.qa :is(button, a, input, select, textarea):focus-visible {
+  outline: 3px solid #948bf5;
+  outline-offset: 2px;
+}
+.qa :is(button, a, select) {
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+.qa :is(button, input, select, textarea) {
+  font: inherit;
+  font-size: 13px;
+  color: inherit;
+  background: white;
+  border: 1px solid #dce0e9;
+  border-radius: 9px;
+  padding: 8px 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+.qa button,
+.qa-link,
+.qa-switch,
+.qa-bell,
+.qa-icon,
+.qa-badge,
+.qa-row,
+.qa-between,
+.qa-brand,
+.qa-keys span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.qa :is(button, select) {
+  font-weight: 500;
+  white-space: nowrap;
+}
+.qa button:hover:not(:disabled),
+.qa-results a:hover {
+  background: #efedff;
+  color: var(--violet);
+}
+.qa button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.qa button.primary,
+.qa .qa-switch {
+  background: var(--violet);
+  border-color: transparent;
+  color: white;
+}
+.qa button.danger {
+  background: #c33551;
+  color: white;
+  border-color: transparent;
+}
+.qa button:is(.primary, .danger):hover:not(:disabled),
+.qa .qa-switch:hover {
+  background: #30286c;
+  color: white;
+}
+.qa :is(input, textarea)::placeholder {
+  color: #788499;
+}
+.qa label {
+  display: grid;
+  font-size: 13px;
+  font-weight: 500;
+  gap: 6px;
+}
+.qa textarea {
+  resize: vertical;
+}
+.qa svg {
+  flex-shrink: 0;
+  stroke-width: 1.8;
+}
+.qa h1,
+.qa h2,
+.qa b,
+.qa strong {
+  color: inherit;
+  font-family: inherit;
+  font-weight: 600;
+}
+.qa h1 {
+  font-size: clamp(23px, 2.2vw, 29px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.4;
+  margin-bottom: 3px;
+}
+.qa h2 {
+  font-size: 16px;
+  letter-spacing: -0.025em;
+  line-height: 1.55;
+}
+.qa p,
+.qa small {
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+.qa small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.qa p {
+  font-size: 13px;
+  margin: 8px 0;
+}
+.qa .qa-row {
+  display: flex;
+  justify-content: flex-start;
+  min-width: 0;
+}
+.qa .qa-between {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.qa .qa-wrap {
+  flex-wrap: wrap;
+}
+.qa-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+.qa-link {
+  color: var(--violet);
+  font-weight: 500;
+  font-size: 13px;
+  gap: 3px;
+}
+.qa-link:hover {
+  text-decoration: underline;
+}
+.qa aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--side);
+  z-index: 52;
+  display: flex;
+  flex-direction: column;
+  background: #171c32;
+  color: #bec6db;
+}
+.qa-brand {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  padding: 20px 18px;
+  justify-content: flex-start;
+}
+.qa-brand span,
+.qa-account > span,
+.qa-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #7566ee;
+}
+.qa-brand small {
+  color: #dbd8ff;
+  background: #333754;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+.qa nav {
+  flex: 1;
+  padding: 0 13px 20px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #424959 transparent;
+}
+.qa nav .qa-nav-title {
+  font:
+    600 10px/1.5 'Be Vietnam Pro',
+    'QA Vietnam',
+    'Segoe UI',
+    sans-serif;
+  color: #909bb9;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 20px 13px 7px;
+}
+.qa nav > div:first-child .qa-nav-title {
+  padding-top: 6px;
+}
+.qa nav a,
+.qa-results a {
+  display: flex;
+  align-items: center;
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 500;
+  gap: 12px;
+  min-height: 41px;
+  margin-top: 2px;
+}
+.qa nav a:hover,
+.qa aside button:hover:not(:disabled) {
+  background: #282f4c;
+  color: white;
+}
+.qa nav [aria-current] {
+  background: #6254dc;
+  color: white;
+}
+.qa nav b {
+  margin-left: auto;
+  color: white;
+  font-size: 11px;
+  background: #ba425e;
+  border-radius: 7px;
+  padding: 1px 7px;
+}
+.qa .qa-account {
+  border-top: 1px solid #333953;
+  padding: 16px;
+  gap: 11px;
+  color: white;
+  font-size: 13px;
+}
+.qa-account > span {
+  border-radius: 50%;
+  background: #d8d6ff;
+  color: #403b9d;
+  font-weight: 700;
+}
+.qa-account div {
+  flex: 1;
+  min-width: 0;
+}
+.qa-account b,
+.qa-list b {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.qa-account small {
+  color: #aeb9d4;
+}
+.qa aside button,
+.qa header button {
+  background: transparent;
+  border: 0;
+  padding: 8px;
+}
+.qa main {
+  margin-left: var(--side);
+}
+.qa header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(18px, 3vw, 44px);
+  height: 70px;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  color: var(--sub);
+}
+.qa button.qa-find {
+  background: #f6f7fb;
+  width: min(33vw, 365px);
+  justify-content: flex-start;
+  border: 1px solid #eceef5;
+  padding: 8px 13px;
+  font-weight: 400;
+}
+.qa-find kbd {
+  font-family: inherit;
+  font-size: 11px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 1px 6px;
+  margin-left: auto;
+  border-radius: 5px;
+}
+.qa-bell {
+  position: relative;
+  padding: 8px;
+}
+.qa-bell i {
+  background: #e44b63;
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid white;
+}
+.qa-switch {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 9px;
+  margin-left: 8px;
+  gap: 4px;
+}
+.qa-switch svg {
+  margin-right: 4px;
+}
+.qa .qa-mobile {
+  display: none;
+}
+.qa-body {
+  max-width: 1580px;
+  margin: 0 auto;
+  padding: 28px clamp(18px, 3vw, 44px) 56px;
+}
+.qa-range {
+  display: flex;
+  padding: 4px;
+  gap: 2px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+.qa-range button {
+  border: none;
+  color: var(--sub);
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 7px;
+}
+.qa-range button[aria-pressed='true'] {
+  background: #edeaff;
+  color: #493ac2;
+  font-weight: 600;
+}
+.qa-panel {
+  padding: 21px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: white;
+  min-width: 0;
+  box-shadow: 0 2px 4px #25335504;
+}
+.qa-stats,
+.qa-split,
+.qa-halves {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.qa-split {
+  grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
+}
+.qa-halves {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.qa-stats a {
+  color: #505c76;
+  font-weight: 500;
+  font-size: 13px;
+  padding: 17px 19px;
+}
+.qa-stats a:hover {
+  border-color: #aca4ff;
+}
+.qa-stats .qa-between {
+  gap: 4px;
+}
+.qa-stats .qa-between > svg {
+  color: #8490a6;
+}
+.qa-stats strong,
+.qa-summary strong,
+.qa-ring strong {
+  display: block;
+  font-size: 29px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  color: var(--ink);
+  margin: 9px 0 2px;
+}
+.qa-stats small {
+  font-weight: 400;
+}
+.qa .qa-keys {
+  margin: 15px 0;
+  flex-wrap: wrap;
+  font-size: 12px;
+  gap: 15px;
+  color: var(--sub);
+}
+.qa-keys b {
+  color: var(--ink);
+}
+.qa-keys i,
+.qa-legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.qa-keys small {
+  margin-left: auto;
+}
+.qa-plot {
+  height: 185px;
+  position: relative;
+  margin: 10px 18px 32px 40px;
+}
+.qa-plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.qa-plot small {
+  white-space: nowrap;
+  position: absolute;
+  font-size: 11px;
+}
+.qa-gridline {
+  position: absolute;
+  border-top: 1px dashed #e1e5ef;
+  width: 100%;
+}
+.qa-gridline small {
+  right: calc(100% + 10px);
+  transform: translateY(-50%);
+}
+.qa-day {
+  top: calc(100% + 10px);
+  transform: translateX(-50%);
+}
+.qa-guide {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed #69639a;
+  pointer-events: none;
+}
+.qa-guide > div {
+  position: absolute;
+  top: 20%;
+  background: #191e37;
+  color: white;
+  white-space: nowrap;
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-size: 12px;
+}
+.qa-split > .qa-panel:has(.qa-ring-block) {
+  display: flex;
+  flex-direction: column;
+}
+.qa-legend .qa-row {
+  overflow-wrap: anywhere;
+}
+.qa-ring-block {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 22px;
+  flex-wrap: wrap;
+  padding: 18px 0 0;
+}
+.qa-ring {
+  width: 148px;
+  height: 148px;
+  padding: 17px;
+  border-radius: 50%;
+}
+.qa-ring > div {
+  height: 100%;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.qa-ring strong {
+  margin: 0;
+  font-size: 25px;
+}
+.qa-legend {
+  min-width: 185px;
+  flex: 1;
+  font-size: 12px;
+  color: #46516a;
+  display: grid;
+  gap: 10px;
+}
+.qa-legend b {
+  margin-left: auto;
+}
+.qa-list {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 15px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #edf0f6;
+}
+.qa-list:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.qa-list:hover,
+.qa-game-counts a:hover {
+  color: var(--violet);
+}
+.qa-list img {
+  width: 57px;
+  height: 42px;
+  border-radius: 9px;
+  object-fit: cover;
+  background: #222;
+}
+.qa-list > div {
+  flex: 1;
+  min-width: 0;
+}
+.qa-track {
+  height: 6px;
+  background: #f0f2f8;
+  border-radius: 8px;
+  margin-top: 7px;
+  overflow: hidden;
+}
+.qa-track i {
+  display: block;
+  height: 100%;
+  border-radius: 8px;
+}
+.qa-bars {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.qa-empty {
+  min-height: 165px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.qa-summary {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  align-items: center;
+  gap: 32px;
+}
+.qa-summary .qa-bars {
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 18px 25px;
+  margin: 0;
+}
+.qa-summary strong {
+  margin: 2px 0;
+}
+.qa-table-panel {
+  padding: 0;
+  overflow: hidden;
+}
+.qa-tools {
+  padding: 16px 19px;
+}
+.qa-search {
+  display: flex;
+  flex: 1;
+  min-width: min(235px, 100%);
+  position: relative;
+}
+.qa-search input {
+  width: 100%;
+  padding-right: 43px;
+}
+.qa-search button {
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  border: none;
+  padding: 8px 10px;
+  color: var(--sub);
+}
+.qa-filter {
+  padding: 0 20px 10px;
+}
+.qa-scroll {
+  overflow: auto;
+}
+.qa table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.qa th,
+.qa td {
+  padding: 13px 17px;
+  border-bottom: 1px solid #ebedf4;
+  max-width: 270px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.qa td small {
+  margin-top: 3px;
+}
+.qa th {
+  font-weight: 500;
+  color: #62708b;
+  background: #f7f8fc;
+  font-size: 12px;
+  border-top: 1px solid var(--line);
+}
+.qa tr[tabindex] {
+  cursor: pointer;
+}
+.qa tbody tr:hover {
+  background: #f9f9ff;
+}
+.qa td button {
+  padding: 5px;
+  color: var(--sub);
+}
+.qa-badge {
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-weight: 500;
+  font-size: 12px;
+  background: #f0eeff;
+  color: #5145ba;
+}
+.qa-badge.good {
+  background: #def7ee;
+  color: #107457;
+}
+.qa-badge.bad,
+.qa-error {
+  background: #ffeff1;
+  color: #b22946;
+}
+.qa-error {
+  padding: 12px 16px;
+  border-radius: 11px;
+  font-size: 13px;
+}
+.qa-game {
+  display: grid;
+  grid-template-columns: minmax(145px, 22%) 1fr;
+  gap: 23px;
+}
+.qa-game > img {
+  width: 100%;
+  height: 100%;
+  max-height: 210px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #1e2031;
+}
+.qa-game-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+.qa-game-counts strong {
+  font-size: 20px;
+}
+.qa-setting {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.qa-setting:last-child {
+  border: 0;
+}
+.qa-setting button {
+  border: 0;
+  font-size: 12px;
+  color: var(--sub);
+}
+.qa-setting i {
+  display: block;
+  width: 36px;
+  height: 22px;
+  border-radius: 20px;
+  padding: 3px;
+  background: #a4afc3;
+}
+.qa-setting i:after {
+  content: '';
+  display: block;
+  border-radius: 50%;
+  background: white;
+  height: 16px;
+  width: 16px;
+}
+.qa-setting [aria-checked='true'] i {
+  background: var(--violet);
+}
+.qa-setting [aria-checked='true'] i:after {
+  transform: translateX(14px);
+}
+.qa dialog {
+  width: min(550px, 94vw);
+  max-height: 88dvh;
+  margin: auto;
+  color: inherit;
+  overflow: auto;
+  padding: 0;
+}
+.qa dialog::backdrop {
+  background: #1116307d;
+  backdrop-filter: blur(3px);
+}
+.qa dialog > .qa-stack {
+  padding: 23px;
+}
+.qa dialog p,
+.qa dd,
+.qa-results a {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.qa dl > div {
+  display: grid;
+  grid-template-columns: 35% minmax(0, 1fr);
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.qa dt {
+  color: var(--sub);
+}
+.qa-results {
+  max-height: 50dvh;
+  overflow: auto;
+}
+.qa-spin {
+  animation: qa-spin 1s linear infinite;
+}
+@keyframes qa-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-height: 880px) {
+  .qa nav a {
+    min-height: 34px;
+    padding: 7px 12px;
+  }
+  .qa nav .qa-nav-title {
+    padding-top: 13px;
+    padding-bottom: 4px;
+  }
+  .qa-brand,
+  .qa .qa-account {
+    padding-block: 13px;
+  }
+}
+@media (max-width: 1190px) {
+  .qa {
+    --side: 215px;
+  }
+  .qa-stats a {
+    padding: 15px;
+  }
+  .qa-stats .qa-between > svg {
+    display: none;
+  }
+  .qa-stats,
+  .qa-halves,
+  .qa-split {
+    gap: 13px;
+  }
+  .qa-game {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 1010px) {
+  .qa main {
+    margin: 0;
+  }
+  .qa aside {
+    display: none;
+    width: 245px;
+  }
+  .qa aside.show {
+    display: flex;
+  }
+  .qa .qa-mobile {
+    display: flex;
+  }
+  .qa .qa-shade,
+  .qa .qa-shade:hover:not(:disabled) {
+    position: fixed;
+    inset: 0;
+    background: #15193288;
+    border: none;
+    border-radius: 0;
+    z-index: 51;
+  }
+  .qa header {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  .qa header > .qa-row {
+    margin-left: auto;
+  }
+}
+@media (max-width: 780px) {
+  .qa-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .qa-split,
+  .qa-halves {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .qa-summary {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .qa-summary > div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .qa-summary strong {
+    font-size: 22px;
+  }
+  .qa button.qa-find {
+    width: auto;
+    background: none;
+    border: 0;
+    padding: 8px;
+  }
+  .qa-find span,
+  .qa-find kbd,
+  .qa-switch span {
+    display: none;
+  }
+  .qa header {
+    height: 60px;
+    padding: 0 10px;
+    gap: 2px;
+  }
+  .qa-switch {
+    padding: 9px 11px;
+    margin: 0;
+  }
+  .qa-body {
+    padding: 19px 13px 42px;
+  }
+  .qa-stack {
+    gap: 14px;
+  }
+  .qa-panel:not(dialog, .qa-table-panel) {
+    padding: 15px;
+  }
+  .qa h2 {
+    font-size: 15px;
+  }
+  .qa-range {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .qa-range button {
+    flex: 1;
+    padding-inline: 4px;
+  }
+  .qa-tools {
+    padding: 13px;
+  }
+  .qa-list {
+    gap: 9px;
+  }
+  .qa-plot {
+    height: 155px;
+    margin-left: 30px;
+  }
+  .qa-stats {
+    gap: 10px;
+  }
+  .qa-stats a.qa-panel {
+    font-size: 12px;
+    padding: 12px;
+  }
+  .qa-stats small {
+    font-size: 11px;
+  }
+  .qa-stats strong {
+    font-size: 24px;
+  }
+  .qa-icon {
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+  }
+}
+
+body:has(.qa-dialog[open]) {
+  overflow: hidden;
+}
+.qa tr[tabindex]:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: -3px;
+}
+.qa .qa-dialog {
+  width: min(680px, 94vw);
+  max-height: 92dvh;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 22px 84px #10143340;
+}
+.qa .qa-dialog.wide {
+  width: min(1000px, 96vw);
+}
+.qa .qa-dialog.editor {
+  width: min(590px, 94vw);
+}
+.qa .qa-dialog.result {
+  width: min(410px, 92vw);
+}
+.qa .qa-dialog > .qa-stack {
+  overflow: auto;
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+  padding: 0 24px 24px;
+}
+.qa .qa-dialog.editor > .qa-stack {
+  padding-bottom: 0;
+}
+.qa .qa-window-title {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  padding: 16px 24px;
+  margin: 0 -24px;
+  background: white;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: nowrap;
+}
+.qa-window-title h2 {
+  overflow-wrap: anywhere;
+  font-size: 17px;
+}
+.qa-window-title button {
+  flex-shrink: 0;
+}
+.qa .qa-dialog::backdrop {
+  background: #10163159;
+  backdrop-filter: blur(2px);
+}
+.qa .qa-dialog.result::backdrop {
+  background: #1417387d;
+}
+.qa .qa-dialog fieldset {
+  border: none;
+  min-width: 0;
+}
+.qa .qa-dialog input[type='file'] {
+  background: #f5f5ff;
+  padding: 14px;
+  border: 1.5px dashed #ada5ef;
+  cursor: pointer;
+}
+.qa input[type='file']::file-selector-button {
+  background: #e7e4ff;
+  color: #4d42be;
+  border-radius: 7px;
+  border: none;
+  padding: 7px 10px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+.qa .qa-save-bar {
+  position: sticky;
+  bottom: 0;
+  background: #f6f7ff;
+  border-top: 1px solid #dee0f1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px -24px 0;
+  padding: 15px 24px;
+}
+.qa-save-bar small {
+  margin-right: auto;
+  color: #564daf;
+  font-weight: 500;
+}
+.qa-feedback {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 4px 0 10px;
+}
+.qa-feedback p {
+  font-size: 14px;
+  color: var(--ink);
+  white-space: pre-wrap;
+  max-width: 100%;
+}
+.qa .qa-identity {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  background: #f7f8fb;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.qa-identity > span:first-child {
+  display: grid;
+  place-items: center;
+  color: #4c43c2;
+  background: #e2e0ff;
+  font-weight: 700;
+  font-size: 18px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.qa-identity > div {
+  flex: 1;
+}
+.qa .qa-entry {
+  width: 100%;
+  text-align: left;
+  border: none;
+  border-radius: 10px;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 14px 12px;
+  white-space: normal;
+}
+.qa .qa-entry + .qa-entry {
+  border-top: 1px solid #eceef5;
+}
+.qa-entry img {
+  width: 86px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+.qa-entry span:has(b) {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.qa-entry b {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.qa-entry .qa-badge {
+  flex-shrink: 0;
+}
+.qa-cover {
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 13px;
+  background: #171c32;
+}
+.qa-preview {
+  width: 100%;
+  height: min(64dvh, 600px);
+  border: none;
+  background: white;
+}
+.qa-level,
+.qa-message {
+  color: #4d40bf;
+  background: #edebff;
+  padding: 12px;
+  border-radius: 12px;
+}
+.qa-message {
+  padding: 20px;
+  overflow-wrap: anywhere;
+}
+.qa-message p {
+  color: inherit;
+  margin-bottom: 0;
+}
+.qa .warning {
+  background: #fff1da;
+  color: #934a00;
+}
+.qa .critical {
+  background: #ffedf0;
+  color: #b72644;
+}
+.qa .qa-dialog .qa-game {
+  grid-template-columns: minmax(170px, 26%) minmax(0, 1fr);
+}
+.qa .qa-dialog .qa-game > img {
+  min-height: 120px;
+  height: auto;
+  aspect-ratio: 16/10;
+}
+.qa .qa-dialog .qa-stack .qa-dialog {
+  font-size: 14px;
+}
+.qa nav a {
+  min-height: 36px;
+  padding: 8px 12px;
+}
+.qa nav .qa-nav-title {
+  padding-block: 14px 4px;
+}
+@media (max-width: 680px) {
+  .qa .qa-dialog > .qa-stack {
+    padding-inline: 15px;
+  }
+  .qa .qa-save-bar,
+  .qa .qa-window-title {
+    margin-inline: -15px;
+    padding: 12px 15px;
+  }
+  .qa .qa-save-bar small {
+    width: 100%;
+  }
+  .qa .qa-dialog .qa-game {
+    grid-template-columns: 1fr;
+  }
+  .qa .qa-entry {
+    gap: 8px;
+    padding-inline: 0;
+  }
+  .qa .qa-entry img {
+    width: 48px;
+    height: 42px;
+  }
+  .qa-entry b {
+    font-size: 12px;
+  }
+  .qa-entry small {
+    font-size: 11px;
+  }
+  .qa .qa-entry .qa-badge {
+    font-size: 11px;
+    max-width: 92px;
+  }
+}
+
+.qa .qa-related {
+  gap: 4px 12px;
+  border-block: 1px solid var(--line);
+  padding-block: 12px;
+}
+.qa .qa-related button {
+  color: var(--violet);
+  padding: 4px;
+  border: 0;
+  font-size: 12px;
+}
+.qa .qa-quick {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.qa .qa-quick a {
+  padding: 9px 12px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.qa .qa-quick a:hover {
+  text-decoration: none;
+  background: #eeedff;
+}
+
+.qa aside nav button.qa-nav-title {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px 6px;
+  border-radius: 7px;
+  margin-top: 4px;
+}
+.qa .qa-nav-title[aria-expanded='false'] svg {
+  transform: rotate(-90deg);
+}
+.qa nav a {
+  gap: 9px;
+}
+.qa .qa-legend {
+  max-height: 255px;
+  overflow: auto;
+}
+.qa-legend .qa-row {
+  padding-right: 6px;
+}
+.qa .qa-legend b {
+  white-space: nowrap;
+}
